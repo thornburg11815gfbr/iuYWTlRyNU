@@ -1,0 +1,39 @@
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+random_number = generate_random_number()
+print(random_number)
+
+if random_number % 2 == 0:
+    print("Random number is even.")
+else:
+    print("Random number is odd.")
+
+random_list = [random.randint(1, 10) for _ in range(10)]
+print(random_list)
+
+sum_of_list = sum(random_list)
+print(sum_of_list) 
+
+max_value = max(random_list)
+print(max_value) 
+
+min_value = min(random_list)
+print(min_value) 
+
+sorted_list = sorted(random_list)
+print(sorted_list) 
+
+unique_values = set(random_list)
+print(unique_values) 
+
+random_string = ''.join(random.choices("abcdefghijklmnopqrstuvwxyz", k=10))
+print(random_string) 
+
+random_boolean = bool(random.getrandbits(1))
+print(random_boolean)
+
+random_dict = {random_string: random_number for _ in range(5)}
+print(random_dict)
